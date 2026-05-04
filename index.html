@@ -25,12 +25,13 @@
     <nav>
         <div class="container">
             <a href="#" class="logo">WEBLIFE<span class="gradient-text">.CA</span></a>
-            <ul class="nav-links">
-                <li><a href="#services">Services</a></li>
-                <li><a href="#work">Work</a></li>
-                <li><a href="#process">Process</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
+            <div class="nav-links">
+                <a href="#services" data-i18n="nav_services">Services</a>
+                <a href="#work" data-i18n="nav_work">Work</a>
+                <a href="#process" data-i18n="nav_process">Process</a>
+                <a href="#contact" data-i18n="nav_contact" class="btn btn-primary" style="padding: 0.5rem 1.5rem;">Get in Touch</a>
+                <button id="lang-toggle" class="btn" style="background: transparent; border: 1px solid var(--glass-border); padding: 0.5rem 1rem; margin-left: 1rem; color: white; cursor: pointer;">EN</button>
+            </div>
         </div>
         <div id="scroll-progress"></div>
     </nav>
@@ -43,47 +44,47 @@
                 <div class="hero-overlay"></div>
             </div>
             <div class="container" style="position: relative; z-index: 10;">
-                <h1 class="reveal">Engineering <br><span class="gradient-text" id="typewriter"></span></h1>
-                <p class="reveal">Leveraging advanced AI to architect high-performance digital ecosystems. From high-converting landing pages to scalable enterprise MVPs.</p>
+                <h1 class="reveal"><span data-i18n="hero_title">Engineering</span> <br><span class="gradient-text" id="typewriter"></span></h1>
+                <p class="reveal" data-i18n="hero_subtitle">Leveraging advanced AI to architect high-performance digital ecosystems. From high-converting landing pages to scalable enterprise MVPs.</p>
                 <div class="reveal">
-                    <a href="#contact" class="btn btn-primary">Start a Project</a>
+                    <a href="#contact" class="btn btn-primary" data-i18n="hero_cta">Start a Project</a>
                 </div>
             </div>
         </section>
 
         <!-- Services Section -->
         <section id="services" class="container">
-            <h2 class="reveal" style="font-size: 3rem; margin-bottom: 4rem;">Expertise<span class="gradient-text">.</span></h2>
+            <h2 class="reveal" style="font-size: 3rem; margin-bottom: 4rem;"><span data-i18n="expertise_title">Expertise</span><span class="gradient-text">.</span></h2>
             <div class="grid">
                 <div class="card reveal">
                     <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--accent-primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom: 1.5rem;"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><line x1="3" x2="21" y1="9" y2="9"/><line x1="9" x2="9" y1="21" y2="9"/></svg>
-                    <h3>Custom Websites</h3>
-                    <p>Clean, modern, and high-performance websites built to tell your story and convert visitors into customers.</p>
+                    <h3 data-i18n="exp_web_title">Custom Websites</h3>
+                    <p data-i18n="exp_web_desc">Clean, modern, and high-performance websites built to tell your story and convert visitors into customers.</p>
                 </div>
                 <div class="card reveal">
                     <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--accent-primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom: 1.5rem;"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-                    <h3>Landing Pages</h3>
-                    <p>High-converting landing pages optimized for speed and user experience to maximize your marketing ROI.</p>
+                    <h3 data-i18n="exp_lp_title">Landing Pages</h3>
+                    <p data-i18n="exp_lp_desc">High-converting landing pages optimized for speed and user experience to maximize your marketing ROI.</p>
                 </div>
                 <div class="card reveal">
                     <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--accent-primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom: 1.5rem;"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
-                    <h3>MVP Development</h3>
-                    <p>Taking your idea from concept to launch with scalable architecture and rapid development cycles.</p>
+                    <h3 data-i18n="exp_mvp_title">MVP Development</h3>
+                    <p data-i18n="exp_mvp_desc">Taking your idea from concept to launch with scalable architecture and rapid development cycles.</p>
                 </div>
                 <div class="card reveal">
                     <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--accent-primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom: 1.5rem;"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg>
-                    <h3>Mobile-First Design</h3>
-                    <p>Ensuring your digital presence looks stunning and functions perfectly on every device, from phone to desktop.</p>
+                    <h3 data-i18n="exp_mob_title">Mobile-First Design</h3>
+                    <p data-i18n="exp_mob_desc">Ensuring your digital presence looks stunning and functions perfectly on every device, from phone to desktop.</p>
                 </div>
                 <div class="card reveal">
                     <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--accent-primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom: 1.5rem;"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
-                    <h3>E-commerce Solutions</h3>
-                    <p>Building secure, scalable online stores that provide seamless shopping experiences and drive sales.</p>
+                    <h3 data-i18n="exp_ecom_title">E-commerce Solutions</h3>
+                    <p data-i18n="exp_ecom_desc">Building secure, scalable online stores that provide seamless shopping experiences and drive sales.</p>
                 </div>
                 <div class="card reveal">
                     <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--accent-primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom: 1.5rem;"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg>
-                    <h3>SEO & Performance</h3>
-                    <p>Optimizing every line of code for search engines and lightning-fast load speeds to keep users engaged.</p>
+                    <h3 data-i18n="exp_seo_title">SEO & Performance</h3>
+                    <p data-i18n="exp_seo_desc">Optimizing every line of code for search engines and lightning-fast load speeds to keep users engaged.</p>
                 </div>
             </div>
         </section>
@@ -91,7 +92,7 @@
         <!-- Tech Stack Section -->
         <section class="container" style="padding-top: 0;">
             <div class="reveal" style="background: var(--surface-color); padding: 4rem; border-radius: 32px; border: 1px solid var(--glass-border); text-align: center;">
-                <h3 style="margin-bottom: 2rem; color: var(--text-muted); font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.2em;">The Stack</h3>
+                <h3 style="margin-bottom: 2rem; color: var(--text-muted); font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.2em;" data-i18n="stack_title">The Stack</h3>
                 <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 3rem; align-items: center; opacity: 0.7;">
                     <span style="font-weight: 700; font-size: 1.5rem;">React</span>
                     <span style="font-weight: 700; font-size: 1.5rem;">Next.js</span>
@@ -106,14 +107,14 @@
         </section>
 
         <section id="work" class="container">
-            <h2 class="reveal" style="font-size: 3rem; margin-bottom: 4rem;">Selected Work<span class="gradient-text">.</span></h2>
+            <h2 class="reveal" style="font-size: 3rem; margin-bottom: 4rem;"><span data-i18n="work_title">Recent Work</span><span class="gradient-text">.</span></h2>
             <div class="portfolio-grid">
                 <div class="portfolio-item reveal">
                     <img src="assets/project1.png" alt="E-commerce Platform Mockup" id="project1-img">
                     <div class="portfolio-overlay">
                         <div class="portfolio-info">
                             <h4>LuxeCart E-commerce</h4>
-                            <p>Premium online shopping experience</p>
+                            <p data-i18n="work1_desc">Premium online shopping experience</p>
                             <span class="tag">React</span> <span class="tag">Node.js</span>
                         </div>
                     </div>
@@ -123,7 +124,7 @@
                     <div class="portfolio-overlay">
                         <div class="portfolio-info">
                             <h4>Nova Analytics</h4>
-                            <p>Real-time SaaS monitoring dashboard</p>
+                            <p data-i18n="work2_desc">Real-time SaaS monitoring dashboard</p>
                             <span class="tag">Next.js</span> <span class="tag">Supabase</span>
                         </div>
                     </div>
@@ -133,7 +134,7 @@
                     <div class="portfolio-overlay">
                         <div class="portfolio-info">
                             <h4>Flow Mobile</h4>
-                            <p>High-converting app landing page</p>
+                            <p data-i18n="work3_desc">High-converting app landing page</p>
                             <span class="tag">Vanilla JS</span> <span class="tag">Figma</span>
                         </div>
                     </div>
@@ -143,7 +144,7 @@
                     <div class="portfolio-overlay">
                         <div class="portfolio-info">
                             <h4>Pulse Media</h4>
-                            <p>Dynamic creative agency portfolio</p>
+                            <p data-i18n="work4_desc">Dynamic creative agency portfolio</p>
                             <span class="tag">Astro</span> <span class="tag">Tailwind</span>
                         </div>
                     </div>
@@ -153,27 +154,27 @@
 
         <!-- Process Section -->
         <section id="process" class="container">
-            <h2 class="reveal" style="font-size: 3rem; margin-bottom: 4rem;">The Process<span class="gradient-text">.</span></h2>
+            <h2 class="reveal" style="font-size: 3rem; margin-bottom: 4rem;"><span data-i18n="process_title">The Process</span><span class="gradient-text">.</span></h2>
             <div class="grid">
                 <div class="card reveal" style="position: relative;">
                     <div style="font-size: 4rem; opacity: 0.1; position: absolute; top: 1rem; right: 2rem; font-weight: 900;">01</div>
-                    <h3 style="color: var(--accent-secondary); margin-bottom: 1rem;">Discovery</h3>
-                    <p>We start by diving deep into your vision, goals, and target audience to build a rock-solid foundation.</p>
+                    <h3 style="color: var(--accent-secondary); margin-bottom: 1rem;" data-i18n="proc_1_title">Discovery</h3>
+                    <p data-i18n="proc_1_desc">We start by diving deep into your vision, goals, and target audience to build a rock-solid foundation.</p>
                 </div>
                 <div class="card reveal" style="position: relative;">
                     <div style="font-size: 4rem; opacity: 0.1; position: absolute; top: 1rem; right: 2rem; font-weight: 900;">02</div>
-                    <h3 style="color: var(--accent-secondary); margin-bottom: 1rem;">Strategy</h3>
-                    <p>Our AI-powered systems architect the most efficient path to market, ensuring scalability and performance.</p>
+                    <h3 style="color: var(--accent-secondary); margin-bottom: 1rem;" data-i18n="proc_2_title">Strategy</h3>
+                    <p data-i18n="proc_2_desc">Our AI-powered systems architect the most efficient path to market, ensuring scalability and performance.</p>
                 </div>
                 <div class="card reveal" style="position: relative;">
                     <div style="font-size: 4rem; opacity: 0.1; position: absolute; top: 1rem; right: 2rem; font-weight: 900;">03</div>
-                    <h3 style="color: var(--accent-secondary); margin-bottom: 1rem;">Execution</h3>
-                    <p>Antigravity takes the lead, generating precision code and stunning visuals in record-breaking time.</p>
+                    <h3 style="color: var(--accent-secondary); margin-bottom: 1rem;" data-i18n="proc_3_title">Execution</h3>
+                    <p data-i18n="proc_3_desc">Antigravity takes the lead, generating precision code and stunning visuals in record-breaking time.</p>
                 </div>
                 <div class="card reveal" style="position: relative;">
                     <div style="font-size: 4rem; opacity: 0.1; position: absolute; top: 1rem; right: 2rem; font-weight: 900;">04</div>
-                    <h3 style="color: var(--accent-secondary); margin-bottom: 1rem;">Launch</h3>
-                    <p>We deploy your digital asset to the world, optimized for conversion and ready to scale infinitely.</p>
+                    <h3 style="color: var(--accent-secondary); margin-bottom: 1rem;" data-i18n="proc_4_title">Launch</h3>
+                    <p data-i18n="proc_4_desc">We deploy your digital asset to the world, optimized for conversion and ready to scale infinitely.</p>
                 </div>
             </div>
         </section>
@@ -182,20 +183,20 @@
         <section id="advantage" class="container">
             <div style="display: flex; gap: 4rem; align-items: center; background: linear-gradient(135deg, rgba(112, 0, 255, 0.1), rgba(0, 209, 255, 0.1)); padding: 5rem; border-radius: 48px; border: 1px solid var(--glass-border);">
                 <div class="reveal" style="flex: 1;">
-                    <h2 style="font-size: 3.5rem; margin-bottom: 2rem;">Powered by <br><span class="gradient-text">Antigravity AI.</span></h2>
-                    <p style="font-size: 1.25rem; margin-bottom: 2rem; color: var(--text-muted);">We don't just build websites; we engineer them using <strong>Antigravity</strong>, the world's most advanced AI coding assistant. This allows us to:</p>
+                    <h2 style="font-size: 3.5rem; margin-bottom: 2rem;"><span data-i18n="adv_title">Powered by</span> <br><span class="gradient-text">Antigravity AI.</span></h2>
+                    <p style="font-size: 1.25rem; margin-bottom: 2rem; color: var(--text-muted);" data-i18n="adv_subtitle">We don't just build websites; we engineer them using <strong>Antigravity</strong>, the world's most advanced AI coding assistant. This allows us to:</p>
                     <ul style="list-style: none; padding: 0;">
                         <li style="margin-bottom: 1.5rem; display: flex; align-items: center; gap: 1rem;">
                             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--accent-secondary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-                            <span><strong>Unmatched Speed:</strong> Go from concept to deployment in days, not weeks.</span>
+                            <span><strong data-i18n="adv_1_bold">Unmatched Speed:</strong> <span data-i18n="adv_1_text">Go from concept to deployment in days, not weeks.</span></span>
                         </li>
                         <li style="margin-bottom: 1.5rem; display: flex; align-items: center; gap: 1rem;">
                             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--accent-secondary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></svg>
-                            <span><strong>Zero-Defect Code:</strong> AI-powered auditing ensures your site is bug-free and secure.</span>
+                            <span><strong data-i18n="adv_2_bold">Zero-Defect Code:</strong> <span data-i18n="adv_2_text">AI-powered auditing ensures your site is bug-free and secure.</span></span>
                         </li>
                         <li style="margin-bottom: 1.5rem; display: flex; align-items: center; gap: 1rem;">
                             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--accent-secondary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 1.912 4.913L19 10l-5.088 2.087L12 17l-1.912-4.913L5 10l5.088-2.087L12 3Z"/><path d="M5 3v4"/><path d="M19 17v4"/><path d="M3 5h4"/><path d="M17 19h4"/></svg>
-                            <span><strong>Infinite Iteration:</strong> We pivot and refine your product at the speed of thought.</span>
+                            <span><strong data-i18n="adv_3_bold">Infinite Iteration:</strong> <span data-i18n="adv_3_text">We pivot and refine your product at the speed of thought.</span></span>
                         </li>
                     </ul>
                 </div>
@@ -212,26 +213,26 @@
         <!-- Contact Section -->
         <section id="contact" class="container" style="text-align: center;">
             <div class="card reveal" style="padding: 5rem 2rem; max-width: 800px; margin: 0 auto;">
-                <h2 style="font-size: clamp(2rem, 5vw, 4rem); margin-bottom: 1rem;">Ready to build something <span class="gradient-text">iconic?</span></h2>
-                <p style="margin-bottom: 3rem; font-size: 1.2rem; color: var(--text-muted);">Fill in your project details or reach out directly at <br><strong>askweblife@gmail.com</strong></p>
+                <h2 style="font-size: clamp(2rem, 5vw, 4rem); margin-bottom: 1rem;"><span data-i18n="contact_title">Ready to build something</span> <span class="gradient-text" data-i18n="contact_gradient">iconic?</span></h2>
+                <p style="margin-bottom: 3rem; font-size: 1.2rem; color: var(--text-muted);"><span data-i18n="contact_subtitle">Fill in your project details or reach out directly at</span> <br><strong>askweblife@gmail.com</strong></p>
                 
                 <div id="contact-success" style="display: none; padding: 3rem 0;">
                     <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="var(--accent-secondary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom: 1.5rem;"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                    <h3 style="font-size: 2rem; margin-bottom: 1rem;">Message Sent!</h3>
-                    <p style="color: var(--text-muted);">We've received your inquiry and will get back to you within 24 hours.</p>
+                    <h3 style="font-size: 2rem; margin-bottom: 1rem;" data-i18n="success_title">Message Sent!</h3>
+                    <p style="color: var(--text-muted);" data-i18n="success_subtitle">We've received your inquiry and will get back to you within 24 hours.</p>
                 </div>
 
                 <form id="contact-form" action="mailto:askweblife@gmail.com" method="post" enctype="text/plain" style="text-align: left; max-width: 500px; margin: 0 auto;">
                     <div style="margin-bottom: 1.5rem;">
-                        <input type="text" name="name" placeholder="Your Name" style="width: 100%; padding: 1rem; background: var(--bg-color); border: 1px solid var(--glass-border); border-radius: 8px; color: white; outline: none;" required>
+                        <input type="text" name="name" placeholder="Your Name" data-i18n-placeholder="placeholder_name" style="width: 100%; padding: 1rem; background: var(--bg-color); border: 1px solid var(--glass-border); border-radius: 8px; color: white; outline: none;" required>
                     </div>
                     <div style="margin-bottom: 1.5rem;">
-                        <input type="email" name="email" placeholder="Your Email" style="width: 100%; padding: 1rem; background: var(--bg-color); border: 1px solid var(--glass-border); border-radius: 8px; color: white; outline: none;" required>
+                        <input type="email" name="email" placeholder="Your Email" data-i18n-placeholder="placeholder_email" style="width: 100%; padding: 1rem; background: var(--bg-color); border: 1px solid var(--glass-border); border-radius: 8px; color: white; outline: none;" required>
                     </div>
                     <div style="margin-bottom: 2rem;">
-                        <textarea name="message" placeholder="Tell us about your project" rows="4" style="width: 100%; padding: 1rem; background: var(--bg-color); border: 1px solid var(--glass-border); border-radius: 8px; color: white; outline: none;" required></textarea>
+                        <textarea name="message" placeholder="Tell us about your project" data-i18n-placeholder="placeholder_project" rows="4" style="width: 100%; padding: 1rem; background: var(--bg-color); border: 1px solid var(--glass-border); border-radius: 8px; color: white; outline: none;" required></textarea>
                     </div>
-                    <button type="submit" class="btn btn-primary" style="width: 100%;">Send Inquiry</button>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;" data-i18n="contact_btn">Send Inquiry</button>
                 </form>
             </div>
         </section>
