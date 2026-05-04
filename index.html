@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brandon Lacoste – Web Developer</title>
+  <meta name="description" content="I build fast, modern websites tailored to your needs. Let's bring your idea to life." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ========== NAV ========== -->
+  <header class="nav-bar" id="navbar">
+    <a class="logo" href="#hero">BL<span>.</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#services">Services</a>
+      <a href="#portfolio">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact" class="btn btn-outline">Hire Me</a>
+    </nav>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <p class="hero-eyebrow">👋 Hi, I'm Brandon</p>
+      <h1>I build websites<br /><span>that work for you.</span></h1>
+      <p class="hero-sub">
+        From landing pages to full web applications — clean code,
+        fast delivery, real results.
+      </p>
+      <div class="hero-cta">
+        <a href="#portfolio" class="btn btn-primary">See My Work</a>
+        <a href="#contact" class="btn btn-ghost">Get a Quote</a>
+      </div>
+    </div>
+    <div class="hero-illustration" aria-hidden="true">
+      <div class="code-window">
+        <div class="code-window-bar">
+          <span class="dot dot-red"></span>
+          <span class="dot dot-yellow"></span>
+          <span class="dot dot-green"></span>
+        </div>
+        <pre class="code-block"><code><span class="c-keyword">const</span> <span class="c-var">site</span> = <span class="c-fn">buildWebsite</span>({
+  design: <span class="c-str">"stunning"</span>,
+  speed:  <span class="c-str">"blazing"</span>,
+  seo:    <span class="c-bool">true</span>,
+  mobile: <span class="c-bool">true</span>,
+});
+
+<span class="c-fn">launch</span>(site); <span class="c-comment">// 🚀</span></code></pre>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES ========== -->
+  <section class="section services" id="services">
+    <div class="container">
+      <h2 class="section-title">What I Do</h2>
+      <p class="section-sub">Every project is built from scratch — no page builders, no shortcuts.</p>
+      <div class="cards">
+        <div class="card">
+          <div class="card-icon">🎨</div>
+          <h3>Design &amp; UI</h3>
+          <p>Pixel-perfect interfaces that look great on any screen, crafted with your brand in mind.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">⚡</div>
+          <h3>Development</h3>
+          <p>Hand-coded HTML, CSS &amp; JavaScript — fast, accessible, and SEO-ready out of the box.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">📱</div>
+          <h3>Responsive Design</h3>
+          <p>Your site will look and perform flawlessly on phones, tablets, and desktops.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🛠️</div>
+          <h3>Maintenance</h3>
+          <p>Ongoing support, updates, and performance monitoring so your site stays in top shape.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PORTFOLIO ========== -->
+  <section class="section portfolio" id="portfolio">
+    <div class="container">
+      <h2 class="section-title">Recent Work</h2>
+      <p class="section-sub">A sample of sites I've designed and built.</p>
+      <div class="portfolio-grid">
+        <article class="portfolio-card">
+          <div class="portfolio-thumb portfolio-thumb-1">
+            <span class="portfolio-tag">E-Commerce</span>
+          </div>
+          <div class="portfolio-info">
+            <h3>ShopLocal</h3>
+            <p>An online store for a local boutique, with cart, checkout, and inventory management.</p>
+            <span class="tech-stack">HTML · CSS · JavaScript</span>
+          </div>
+        </article>
+        <article class="portfolio-card">
+          <div class="portfolio-thumb portfolio-thumb-2">
+            <span class="portfolio-tag">Business</span>
+          </div>
+          <div class="portfolio-info">
+            <h3>Apex Consulting</h3>
+            <p>Corporate website with booking system and animated statistics dashboard.</p>
+            <span class="tech-stack">HTML · CSS · JavaScript</span>
+          </div>
+        </article>
+        <article class="portfolio-card">
+          <div class="portfolio-thumb portfolio-thumb-3">
+            <span class="portfolio-tag">Portfolio</span>
+          </div>
+          <div class="portfolio-info">
+            <h3>Creative Studio</h3>
+            <p>Portfolio site for a photography studio with full-screen gallery and inquiry form.</p>
+            <span class="tech-stack">HTML · CSS · JavaScript</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section class="section about" id="about">
+    <div class="container about-inner">
+      <div class="about-text">
+        <h2 class="section-title" style="text-align:left;">About Me</h2>
+        <p>
+          Hey! I'm Brandon — a self-taught web developer passionate about turning
+          ideas into beautiful, functional websites. I work directly with clients
+          to understand their goals and deliver solutions that actually grow
+          their business.
+        </p>
+        <p>
+          Whether you need a brand-new site, a redesign, or just a few tweaks,
+          I'm here to help. I keep things simple, transparent, and affordable.
+        </p>
+        <ul class="skills-list">
+          <li>HTML5 &amp; CSS3</li>
+          <li>JavaScript (ES6+)</li>
+          <li>Responsive / Mobile-first</li>
+          <li>SEO Best Practices</li>
+          <li>Performance Optimisation</li>
+          <li>Git &amp; Version Control</li>
+        </ul>
+      </div>
+      <div class="about-stats">
+        <div class="stat">
+          <span class="stat-number" data-target="20">0</span>
+          <span class="stat-label">Projects Delivered</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-target="15">0</span>
+          <span class="stat-label">Happy Clients</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-target="3">0</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <h2 class="section-title">Let's Work Together</h2>
+      <p class="section-sub">Tell me about your project and I'll get back to you within 24 hours.</p>
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Jane Smith" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="jane@example.com" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="project">Project Type</label>
+          <select id="project" name="project">
+            <option value="">Select a service…</option>
+            <option value="new-site">New Website</option>
+            <option value="redesign">Redesign</option>
+            <option value="ecommerce">E-Commerce</option>
+            <option value="maintenance">Maintenance / Updates</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell me a bit about your project…" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-submit">Send Message →</button>
+        <p class="form-status" id="formStatus" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <p>© <span id="year"></span> Brandon Lacoste. Built with ❤️ &amp; vanilla code.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
