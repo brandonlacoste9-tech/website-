@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weblife.ca | Premium Web Development & MVPs</title>
+    <meta name="description" content="I build high-performance websites, high-converting landing pages, and scalable MVPs for startups and businesses. Premium design meets technical excellence.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Fonts -->
+    
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+</head>
+<body>
+    <div class="cursor"></div>
+    <button id="back-to-top" title="Go to top">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-up"><path d="m18 15-6-6-6 6"/></svg>
+    </button>
+
+    <nav>
+        <div class="container">
+            <a href="#" class="logo">WEBLIFE<span class="gradient-text">.CA</span></a>
+            <ul class="nav-links">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#work">Work</a></li>
+                <li><a href="#process">Process</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+        <div id="scroll-progress"></div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-visual-container">
+                <img src="assets/hero.png" alt="Futuristic AI Visual" id="hero-img">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="container" style="position: relative; z-index: 10;">
+                <h1 class="reveal">Engineering <br><span class="gradient-text" id="typewriter"></span></h1>
+                <p class="reveal">Leveraging advanced AI to architect high-performance digital ecosystems. From high-converting landing pages to scalable enterprise MVPs.</p>
+                <div class="reveal">
+                    <a href="#contact" class="btn btn-primary">Start a Project</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="container">
+            <h2 class="reveal" style="font-size: 3rem; margin-bottom: 4rem;">Expertise<span class="gradient-text">.</span></h2>
+            <div class="grid">
+                <div class="card reveal">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--accent-primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom: 1.5rem;"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><line x1="3" x2="21" y1="9" y2="9"/><line x1="9" x2="9" y1="21" y2="9"/></svg>
+                    <h3>Custom Websites</h3>
+                    <p>Clean, modern, and high-performance websites built to tell your story and convert visitors into customers.</p>
+                </div>
+                <div class="card reveal">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--accent-primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom: 1.5rem;"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                    <h3>Landing Pages</h3>
+                    <p>High-converting landing pages optimized for speed and user experience to maximize your marketing ROI.</p>
+                </div>
+                <div class="card reveal">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--accent-primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom: 1.5rem;"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+                    <h3>MVP Development</h3>
+                    <p>Taking your idea from concept to launch with scalable architecture and rapid development cycles.</p>
+                </div>
+                <div class="card reveal">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--accent-primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom: 1.5rem;"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg>
+                    <h3>Mobile-First Design</h3>
+                    <p>Ensuring your digital presence looks stunning and functions perfectly on every device, from phone to desktop.</p>
+                </div>
+                <div class="card reveal">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--accent-primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom: 1.5rem;"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
+                    <h3>E-commerce Solutions</h3>
+                    <p>Building secure, scalable online stores that provide seamless shopping experiences and drive sales.</p>
+                </div>
+                <div class="card reveal">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--accent-primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom: 1.5rem;"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg>
+                    <h3>SEO & Performance</h3>
+                    <p>Optimizing every line of code for search engines and lightning-fast load speeds to keep users engaged.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tech Stack Section -->
+        <section class="container" style="padding-top: 0;">
+            <div class="reveal" style="background: var(--surface-color); padding: 4rem; border-radius: 32px; border: 1px solid var(--glass-border); text-align: center;">
+                <h3 style="margin-bottom: 2rem; color: var(--text-muted); font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.2em;">The Stack</h3>
+                <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 3rem; align-items: center; opacity: 0.7;">
+                    <span style="font-weight: 700; font-size: 1.5rem;">React</span>
+                    <span style="font-weight: 700; font-size: 1.5rem;">Next.js</span>
+                    <span style="font-weight: 700; font-size: 1.5rem;">Typescript</span>
+                    <span style="font-weight: 700; font-size: 1.5rem;">Node.js</span>
+                    <span style="font-weight: 700; font-size: 1.5rem;">Shopify</span>
+                    <span style="font-weight: 700; font-size: 1.5rem;">Tailwind</span>
+                    <span style="font-weight: 700; font-size: 1.5rem;">Supabase</span>
+                    <span style="font-weight: 700; font-size: 1.5rem;">Astro</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="work" class="container">
+            <h2 class="reveal" style="font-size: 3rem; margin-bottom: 4rem;">Selected Work<span class="gradient-text">.</span></h2>
+            <div class="portfolio-grid">
+                <div class="portfolio-item reveal">
+                    <img src="assets/project1.png" alt="E-commerce Platform Mockup" id="project1-img">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h4>LuxeCart E-commerce</h4>
+                            <p>Premium online shopping experience</p>
+                            <span class="tag">React</span> <span class="tag">Node.js</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item reveal">
+                    <img src="assets/project2.png" alt="SaaS Dashboard Mockup" id="project2-img">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h4>Nova Analytics</h4>
+                            <p>Real-time SaaS monitoring dashboard</p>
+                            <span class="tag">Next.js</span> <span class="tag">Supabase</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item reveal">
+                    <img src="assets/project3.png" alt="Mobile App Landing Page" id="project3-img">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h4>Flow Mobile</h4>
+                            <p>High-converting app landing page</p>
+                            <span class="tag">Vanilla JS</span> <span class="tag">Figma</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item reveal">
+                    <img src="assets/project4.png" alt="Digital Agency Website" id="project4-img">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h4>Pulse Media</h4>
+                            <p>Dynamic creative agency portfolio</p>
+                            <span class="tag">Astro</span> <span class="tag">Tailwind</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process Section -->
+        <section id="process" class="container">
+            <h2 class="reveal" style="font-size: 3rem; margin-bottom: 4rem;">The Process<span class="gradient-text">.</span></h2>
+            <div class="grid">
+                <div class="card reveal" style="position: relative;">
+                    <div style="font-size: 4rem; opacity: 0.1; position: absolute; top: 1rem; right: 2rem; font-weight: 900;">01</div>
+                    <h3 style="color: var(--accent-secondary); margin-bottom: 1rem;">Discovery</h3>
+                    <p>We start by diving deep into your vision, goals, and target audience to build a rock-solid foundation.</p>
+                </div>
+                <div class="card reveal" style="position: relative;">
+                    <div style="font-size: 4rem; opacity: 0.1; position: absolute; top: 1rem; right: 2rem; font-weight: 900;">02</div>
+                    <h3 style="color: var(--accent-secondary); margin-bottom: 1rem;">Strategy</h3>
+                    <p>Our AI-powered systems architect the most efficient path to market, ensuring scalability and performance.</p>
+                </div>
+                <div class="card reveal" style="position: relative;">
+                    <div style="font-size: 4rem; opacity: 0.1; position: absolute; top: 1rem; right: 2rem; font-weight: 900;">03</div>
+                    <h3 style="color: var(--accent-secondary); margin-bottom: 1rem;">Execution</h3>
+                    <p>Antigravity takes the lead, generating precision code and stunning visuals in record-breaking time.</p>
+                </div>
+                <div class="card reveal" style="position: relative;">
+                    <div style="font-size: 4rem; opacity: 0.1; position: absolute; top: 1rem; right: 2rem; font-weight: 900;">04</div>
+                    <h3 style="color: var(--accent-secondary); margin-bottom: 1rem;">Launch</h3>
+                    <p>We deploy your digital asset to the world, optimized for conversion and ready to scale infinitely.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- The Antigravity Advantage -->
+        <section id="advantage" class="container">
+            <div style="display: flex; gap: 4rem; align-items: center; background: linear-gradient(135deg, rgba(112, 0, 255, 0.1), rgba(0, 209, 255, 0.1)); padding: 5rem; border-radius: 48px; border: 1px solid var(--glass-border);">
+                <div class="reveal" style="flex: 1;">
+                    <h2 style="font-size: 3.5rem; margin-bottom: 2rem;">Powered by <br><span class="gradient-text">Antigravity AI.</span></h2>
+                    <p style="font-size: 1.25rem; margin-bottom: 2rem; color: var(--text-muted);">We don't just build websites; we engineer them using <strong>Antigravity</strong>, the world's most advanced AI coding assistant. This allows us to:</p>
+                    <ul style="list-style: none; padding: 0;">
+                        <li style="margin-bottom: 1.5rem; display: flex; align-items: center; gap: 1rem;">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--accent-secondary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                            <span><strong>Unmatched Speed:</strong> Go from concept to deployment in days, not weeks.</span>
+                        </li>
+                        <li style="margin-bottom: 1.5rem; display: flex; align-items: center; gap: 1rem;">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--accent-secondary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></svg>
+                            <span><strong>Zero-Defect Code:</strong> AI-powered auditing ensures your site is bug-free and secure.</span>
+                        </li>
+                        <li style="margin-bottom: 1.5rem; display: flex; align-items: center; gap: 1rem;">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--accent-secondary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 1.912 4.913L19 10l-5.088 2.087L12 17l-1.912-4.913L5 10l5.088-2.087L12 3Z"/><path d="M5 3v4"/><path d="M19 17v4"/><path d="M3 5h4"/><path d="M17 19h4"/></svg>
+                            <span><strong>Infinite Iteration:</strong> We pivot and refine your product at the speed of thought.</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="reveal" style="flex: 1; text-align: center;">
+                    <div style="position: relative; display: inline-block;">
+                        <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 300px; height: 300px; background: var(--accent-primary); filter: blur(100px); opacity: 0.3; z-index: -1;"></div>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.8;"><rect width="16" height="16" x="4" y="4" rx="2"/><rect width="6" height="6" x="9" y="9"/><path d="M15 2v2"/><path d="M15 20v2"/><path d="M2 15h2"/><path d="M2 9h2"/><path d="M20 15h2"/><path d="M20 9h2"/><path d="M9 2v2"/><path d="M9 20v2"/></svg>
+                        <h4 style="margin-top: 2rem; font-size: 1.5rem; letter-spacing: 0.1em; text-transform: uppercase;">A.I. Core Active</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="container" style="text-align: center;">
+            <div class="card reveal" style="padding: 5rem 2rem; max-width: 800px; margin: 0 auto;">
+                <h2 style="font-size: clamp(2rem, 5vw, 4rem); margin-bottom: 1rem;">Ready to build something <span class="gradient-text">iconic?</span></h2>
+                <p style="margin-bottom: 3rem; font-size: 1.2rem; color: var(--text-muted);">Fill in your project details or reach out directly at <br><strong>askweblife@gmail.com</strong></p>
+                
+                <div id="contact-success" style="display: none; padding: 3rem 0;">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="var(--accent-secondary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom: 1.5rem;"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                    <h3 style="font-size: 2rem; margin-bottom: 1rem;">Message Sent!</h3>
+                    <p style="color: var(--text-muted);">We've received your inquiry and will get back to you within 24 hours.</p>
+                </div>
+
+                <form id="contact-form" action="mailto:askweblife@gmail.com" method="post" enctype="text/plain" style="text-align: left; max-width: 500px; margin: 0 auto;">
+                    <div style="margin-bottom: 1.5rem;">
+                        <input type="text" name="name" placeholder="Your Name" style="width: 100%; padding: 1rem; background: var(--bg-color); border: 1px solid var(--glass-border); border-radius: 8px; color: white; outline: none;" required>
+                    </div>
+                    <div style="margin-bottom: 1.5rem;">
+                        <input type="email" name="email" placeholder="Your Email" style="width: 100%; padding: 1rem; background: var(--bg-color); border: 1px solid var(--glass-border); border-radius: 8px; color: white; outline: none;" required>
+                    </div>
+                    <div style="margin-bottom: 2rem;">
+                        <textarea name="message" placeholder="Tell us about your project" rows="4" style="width: 100%; padding: 1rem; background: var(--bg-color); border: 1px solid var(--glass-border); border-radius: 8px; color: white; outline: none;" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Send Inquiry</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div style="margin-bottom: 2rem;">
+                <a href="#" style="color: var(--text-muted); margin: 0 1.5rem; text-decoration: none; transition: var(--transition); display: inline-flex; align-items: center;" onmouseover="this.style.color='white'" onmouseout="this.style.color='var(--text-muted)'">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                </a>
+                <a href="#" style="color: var(--text-muted); margin: 0 1.5rem; text-decoration: none; transition: var(--transition); display: inline-flex; align-items: center;" onmouseover="this.style.color='white'" onmouseout="this.style.color='var(--text-muted)'">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg>
+                </a>
+                <a href="#" style="color: var(--text-muted); margin: 0 1.5rem; text-decoration: none; transition: var(--transition); display: inline-flex; align-items: center;" onmouseover="this.style.color='white'" onmouseout="this.style.color='var(--text-muted)'">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                </a>
+            </div>
+            <p>&copy; 2026 Weblife.ca. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
